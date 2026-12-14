@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ASCII — Living Typography</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" aria-label="Interactive animated ASCII artwork"></canvas>
+
+  <header>
+    <h1>ASCII<span class="cursor">_</span><small>living typography</small></h1>
+    <output id="status" aria-live="off"></output>
+  </header>
+
+  <footer>
+    <p id="hint"></p>
+    <input id="word" maxlength="14" value="ASCII" spellcheck="false" autocomplete="off" aria-label="Word to build from particles" hidden>
+    <nav aria-label="Visual modes">
+      <button data-mode="0">1 terrain</button>
+      <button data-mode="1">2 flow</button>
+      <button data-mode="2">3 signal</button>
+      <button data-mode="3">4 type</button>
+      <span class="gap"></span>
+      <button id="sound" aria-pressed="false">s sound off</button>
+      <button id="mic" aria-pressed="false">m mic off</button>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
